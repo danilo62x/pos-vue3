@@ -1,0 +1,16 @@
+<template>
+  <div class="flex min-h-screen flex-col" style="background-color: var(--tx-body-bg)">
+    <PublicNavbar />
+    <main class="flex-1">
+      <slot />
+    </main>
+    <PublicFooter />
+    <ToastStack />
+  </div>
+</template>
+
+<script setup lang="ts">
+import PublicNavbar from './PublicNavbar.vue'
+import PublicFooter from './PublicFooter.vue'
+import ToastStack from '@/components/ui/ToastStack.vue'
+</script>
